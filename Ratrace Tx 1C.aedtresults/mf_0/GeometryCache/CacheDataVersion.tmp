@@ -1,0 +1,10 @@
+$begin 'CacheDataVersion'
+	DataVersion=10
+$end 'CacheDataVersion'
+$begin 'VariableValues'
+	Sl='5mm'
+	Sh='0.15mm'
+	Sw='5mm'
+	Cl='4.539mm'
+	Cw='0.178mm'
+$end 'VariableValues'

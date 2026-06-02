@@ -1,0 +1,92 @@
+$begin 'InterrogationCache'
+	Version=1
+	$begin 'ValidationStatus'
+		$begin 'Options'
+			EntityCheckLevel='Strict'
+			IgnoreUnclassifiedObjects=false
+			SkipIntersectionChecks=false
+		$end 'Options'
+		Status=false
+	$end 'ValidationStatus'
+	$begin 'BodyCaches'
+		$begin '6'
+			$begin 'BoundingBox'
+				Low[3: -2.5, -2.5, 0]
+				High[3: 2.5, 2.5, 0.14999999999999999]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '6'
+		$begin '34'
+			$begin 'BoundingBox'
+				Low[3: -2.5000000000000031, -2.5, 0.14999999999999999]
+				High[3: 0.8114042866941128, 2.5, 0.14999999999999999]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '34'
+		$begin '135'
+			$begin 'BoundingBox'
+				Low[3: -2.5, -2.5, 0]
+				High[3: 2.5, 2.5, 0]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '135'
+		$begin '175'
+			$begin 'BoundingBox'
+				Low[3: -0.088999999999999996, -2.5, -4.3368086899420177e-17]
+				High[3: 0.088999999999999996, -2.5, 0.14999999999999997]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '175'
+		$begin '187'
+			$begin 'BoundingBox'
+				Low[3: -0.088999999999999996, 2.5, 0]
+				High[3: 0.088999999999999996, 2.5, 0.14999999999999999]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '187'
+		$begin '199'
+			$begin 'BoundingBox'
+				Low[3: -2.5, 1.1215394999999999, 4.3368086899420177e-17]
+				High[3: -2.5, 1.3270762609368201, 0.15000000000000005]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '199'
+		$begin '211'
+			$begin 'BoundingBox'
+				Low[3: -2.5, -1.3270762609368201, 0]
+				High[3: -2.5, -1.1215394999999999, 0.14999999999999999]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '211'
+		$begin '223'
+			$begin 'BoundingBox'
+				Low[3: -80, -27.5, -25]
+				High[3: 27.500000000000007, 95, 40]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '223'
+		$begin '251'
+			$begin 'Properties'
+				Volume='5624.9999999999964'
+				Area='1949.9999999999993'
+				Valid=true
+			$end 'Properties'
+			$begin 'BoundingBox'
+				Low[3: -55, 55, 0]
+				High[3: -30.000000000000004, 70, 15]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '251'
+	$end 'BodyCaches'
+	$begin 'IntersectionCaches'
+	$end 'IntersectionCaches'
+$end 'InterrogationCache'
